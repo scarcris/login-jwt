@@ -1,0 +1,11 @@
+# Variables de entorno (¡NUNCA subir esto!)
+.env
+
+# Base de datos SQLite
+usuarios.db
+
+# Vendor (dependencias de Composer)
+vendor/
+
+# Composer
+composer.lock
